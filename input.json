@@ -415,24 +415,20 @@
       "detail": "https://mtzy.me"
     },
     "82": {
-      "name": "🎬量子资源",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "detail": "https://cj.lzcaiji.com"
+      "api": "https://jyzyapi.com/provide/vod",
+      "name": "金鹰资源"
     },
     "83": {
-      "name": "🎬暴风资源",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzy.tv"
+      "api": "https://api.yzzy-api.com/inc/ldg_api_all.php/provide/vod",
+      "name": "优质资源库",
+      "detail": "",
+      "is_adult": false
     },
     "84": {
-      "_comment": "备用",
-      "name": "🎬量子影视",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://lzizy.net"
-    },
-    "85": {
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "name": "TV-影视工厂"
+      "api": "http://www.feifei67.com/api.php/provide/vod",
+      "name": "🔞成人22",
+      "detail": "",
+      "is_adult": true
     }
   },
   "custom_category": [
