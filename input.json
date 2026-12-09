@@ -428,6 +428,27 @@
       "name": "🔞金鹰资源3",
       "detail": "",
       "is_adult": true
+    },
+    "85": {
+      "name": "🎬量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com"
+    },
+    "86": {
+      "_comment": "备用",
+      "name": "🎬量子影视",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://lzizy.net"
+    },
+    "87": {
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "name": "TV-影视工厂"
+    },
+    "88": {
+      "api": "http://www.feifei67.com/api.php/provide/vod",
+      "name": "🔞成人22",
+      "detail": "",
+      "is_adult": true
     }
   },
   "custom_category": [
