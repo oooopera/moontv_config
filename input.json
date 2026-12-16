@@ -407,8 +407,14 @@
       "detail": "https://okzyw.cc/index.php/label/help.html"
     },
     "81": {
-      "api": "http://zmcj88.com/api?ac=list",
-      "name": "🔞泡芙资源",
+      "_comment": "无搜索结果",
+      "name": "🔞 CK-资源",
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "detail": "https://ckzy.me"
+    },
+    "82": {
+      "api": "https://www.ckzy1.com/api.php/provide/vod",
+      "name": "🔞CK资源",
       "detail": "",
       "is_adult": true
     }
