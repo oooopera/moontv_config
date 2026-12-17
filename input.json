@@ -417,6 +417,12 @@
       "name": "🔞CK资源",
       "detail": "",
       "is_adult": true
+    },
+    "83": {
+      "api": "http://www.feifei67.com/api.php/provide/vod",
+      "name": "🔞成人22",
+      "detail": "",
+      "is_adult": true
     }
   },
   "custom_category": [
