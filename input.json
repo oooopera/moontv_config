@@ -395,6 +395,26 @@
       "name": "TV-最大点播",
       "api": "http://zuidazy.me/api.php/provide/vod",
       "detail": "https://zuidazy.co"
+    },
+    "79": {
+      "name": "🎬如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "detail": "https://www.ryzyw.com"
+    },
+    "80": {
+      "api": "http://cj.rycjapi.com/api.php/provide/vod",
+      "name": "如意资源"
+    },
+    "81": {
+      "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
+      "name": "优质资源库",
+      "detail": "https://1080zyku.com",
+      "is_adult": false
+    },
+    "82": {
+      "api": "https://lehootv.com/api.php/provide/vod",
+      "name": "乐活影视",
+      "detail": "https://lehootv.com"
     }
   },
   "custom_category": [
