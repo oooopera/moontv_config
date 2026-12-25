@@ -390,6 +390,31 @@
       "name": "优质资源库",
       "detail": "https://1080zyku.com",
       "is_adult": false
+    },
+    "78": {
+      "name": "🎬量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com"
+    },
+    "79": {
+      "_comment": "备用",
+      "name": "🎬量子影视",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://lzizy.net"
+    },
+    "80": {
+      "api": "https://zpsps.com/api.php/provide/vod",
+      "name": "宝片资源",
+      "detail": "https://zpsps.com"
+    },
+    "81": {
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "name": "TV-影视工厂"
+    },
+    "82": {
+      "api": "https://lehootv.com/api.php/provide/vod",
+      "name": "乐活影视",
+      "detail": "https://lehootv.com"
     }
   },
   "custom_category": [
