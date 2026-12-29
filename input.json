@@ -388,24 +388,14 @@
       "detail": "https://zpsps.com"
     },
     "77": {
-      "name": "🎬量子资源",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "detail": "https://cj.lzcaiji.com"
-    },
-    "78": {
-      "_comment": "备用",
-      "name": "🎬量子影视",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://lzizy.net"
-    },
-    "79": {
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "name": "TV-影视工厂"
-    },
-    "80": {
       "api": "https://lehootv.com/api.php/provide/vod",
       "name": "乐活影视",
       "detail": "https://lehootv.com"
+    },
+    "78": {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzy.tv"
     }
   },
   "custom_category": [
