@@ -368,34 +368,40 @@
       "detail": "https://zuidazy.co"
     },
     "73": {
-      "name": "🎬如意资源",
-      "api": "https://cj.rycjapi.com/api.php/provide/vod",
-      "detail": "https://www.ryzyw.com"
-    },
-    "74": {
-      "api": "http://cj.rycjapi.com/api.php/provide/vod",
-      "name": "如意资源"
-    },
-    "75": {
       "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
       "name": "优质资源库",
       "detail": "https://1080zyku.com",
       "is_adult": false
     },
-    "76": {
+    "74": {
       "api": "https://zpsps.com/api.php/provide/vod",
       "name": "宝片资源",
       "detail": "https://zpsps.com"
     },
-    "77": {
+    "75": {
       "api": "https://lehootv.com/api.php/provide/vod",
       "name": "乐活影视",
       "detail": "https://lehootv.com"
     },
-    "78": {
+    "76": {
       "name": "🎬暴风资源",
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "detail": "https://bfzy.tv"
+    },
+    "77": {
+      "name": "🎬量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com"
+    },
+    "78": {
+      "_comment": "备用",
+      "name": "🎬量子影视",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://lzizy.net"
+    },
+    "79": {
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "name": "TV-影视工厂"
     }
   },
   "custom_category": [
